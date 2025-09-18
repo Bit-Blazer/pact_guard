@@ -1,0 +1,14 @@
+[project]
+name = "pactguard-backend"
+version = "0.1.0"
+description = "Legal document analysis API with FastAPI"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "pydantic",
+    "google-generativeai",
+    "python-multipart",
+    "python-dotenv"
+]
